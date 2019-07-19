@@ -3,3 +3,8 @@ Current hearing aids offer only limited relief as they cannot distinguish betwee
 hearing loss.
 
 This project contributes to these goals by comparing different implementations of supervised deep learning systems that can learn to enhance speech from background noise in monaural (single microphone) recordings.
+
+
+**Illustration**: Cocktail Party Effect
+
+![cocktail_party](https://livinglifeinfullspectrum.com.au/site/assets/files/9297/cocktail.300x300.webp)
