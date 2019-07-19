@@ -31,10 +31,10 @@ For the training phase, either an individual or a combination of these features 
 ### Training target: Ideal Ratio Mask (IRM) 
 IRM is calculated using spectrogram/cochleagram and is defined as:
                      
-![equation](https://quicklatex.com/cache3/c1/ql_9f8667c1adcc0c64b88d4941a0bf5cc1_l3.png)
+![irm_eq](https://drive.google.com/uc?export=view&id=11wEhHrV9ja5EZHdARnSAHOziKLb5Z-tb)
 
 where, 
-![equation](http://www.sciweavers.org/tex2img.php?eq=S%28t%2Cf%29%5E2%20and%20N%28t%2Cf%29%5E2&bc=White&fc=Black&im=jpg&fs=12&ff=arev&edit=0) denote speech energy and noise energy within a T-F unit, respectively. The tunable parameter β scales the mask and is commonly chosen to 0.5. With the square root, the IRM preserves the speech energy with each T-F unit, under the assumption that S(t,f) and N(t,f) are uncorrelated. Without the square root, the IRM in is similar to the classical Wiener filter, which is the optimal estimator of target speech in the power spectrum. 
+![eq](https://drive.google.com/uc?export=view&id=1Ge_0gtHjzcwaJo_hPf8Xbx9np3poNyni) denote speech energy and noise energy within a T-F unit, respectively. The tunable parameter β scales the mask and is commonly chosen to 0.5. With the square root, the IRM preserves the speech energy with each T-F unit, under the assumption that S(t,f) and N(t,f) are uncorrelated. Without the square root, the IRM in is similar to the classical Wiener filter, which is the optimal estimator of target speech in the power spectrum. 
 
 **IRM based on a spectrogram**: 
 
